@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment — NEVER commit real credentials
+.env
+
+# Runtime state
+state.json
+discord-session.json
+
+# Debug screenshots
+debug-*.png
+
+# Source maps
+*.js.map

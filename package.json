@@ -1,0 +1,22 @@
+{
+  "name": "discord-reply-automation",
+  "version": "1.0.0",
+  "description": "AI-powered Discord reply bot using Stagehand — helps users with technical problems at human-like random intervals",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx --watch src/index.ts",
+    "build": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.36.0",
+    "@browserbasehq/stagehand": "^3.4.0",
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0"
+  }
+}
